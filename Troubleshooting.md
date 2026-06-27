@@ -1,0 +1,35 @@
+**Table of Contents**
+
+- [I cannot drag-and-drop files into the mod manager.](#i-cannot-drag-and-drop-files-into-the-mod-manager)
+  - [Run as administrator](#run-as-administrator)
+- [Couldn't load/parse \*.ini files - What to do?](#couldnt-loadparse-ini-files---what-to-do)
+- [Login with NexusMods failed](#login-with-nexusmods-failed)
+
+## I cannot drag-and-drop files into the mod manager.
+
+If you try to drag and drop files into the mod manager, it displays this message:  
+<img src="images/mods-dnd-warning.png" width="381" alt="Screenshot of a warning toast message" />
+
+Click "Install mod" and then select "Show drag and drop window" from the options:  
+<img src="images/mods-show-dnd-window.png" width="278" alt="Screenshot of a 'Show drag and drop window' button" />
+
+This will open the "Drag and drop window":  
+<img src="images/mods-dnd-window.png" alt="Screenshot of the 'Drag and drop window'" />
+
+When you drag files into this window, it will show the mod installation dialog.
+
+Unfortunately, there isn't much I can do to make drag and drop work in the main window due to an issue in Tauri, see [tauri-apps/tauri#14373](https://github.com/tauri-apps/tauri/issues/14373).
+
+### Run as administrator
+
+If you're running the mod manager with administrator privileges, Windows will block drag-and-drop for security reasons. (Read more in [this archived blog post](https://web.archive.org/web/20110220151412/http://blogs.msdn.com/b/patricka/archive/2010/01/28/q-why-doesn-t-drag-and-drop-work-when-my-application-is-running-elevated-a-mandatory-integrity-control-and-uipi.aspx))
+
+If possible, try running the mod manager without admin rights. Otherwise use the install buttons. They should always work.
+
+## Couldn't load/parse \*.ini files - What to do?
+
+See: [Troubleshooting: \*.ini files](Troubleshooting:-*.ini-files)
+
+## Login with NexusMods failed
+
+See: [Troubleshooting: Login with NexusMods failed](Troubleshooting:-Login-with-NexusMods-failed)
