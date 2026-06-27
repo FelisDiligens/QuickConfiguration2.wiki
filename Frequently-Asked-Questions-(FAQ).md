@@ -12,7 +12,7 @@
 
 ## Where do I report issues?
 
-Preferably here on GitHub if you have an account: [Issues](https://github.com/FelisDiligens/Fallout76-QuickConfiguration/issues)
+Preferably here on GitHub if you have an account: [Issues](https://github.com/FelisDiligens/QuickConfiguration2/issues)
 
 Or on NexusMods, you can [write a comment](https://www.nexusmods.com/fallout76/mods/546?tab=posts) or [create a bug post](https://www.nexusmods.com/fallout76/mods/546?tab=bugs).
 
