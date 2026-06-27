@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/FelisDiligens/Fallout76-QuickConfiguration/master/Images/banner_github.png" alt="Banner">
+<img src="https://raw.githubusercontent.com/FelisDiligens/QuickConfiguration2/main/assets/banner.png" alt="Banner">
 
 # Wiki & User Guide
 
