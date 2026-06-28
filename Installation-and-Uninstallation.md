@@ -24,6 +24,10 @@ If you wish to "install" the app (integrate it into the menus), I recommend usin
 
 ## How do I update the app?
 
+When automatic update checks are enabled, it will show a little toast message on startup in the bottom right corner if an update is available:
+
+![](images/toast-update-available.png)
+
 In the app's settings, there's a check update button:
 
 ![](images/settings-update-button.png)
