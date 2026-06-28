@@ -185,6 +185,7 @@ The tool row also features these buttons:
 - "Add archive name" let's you add additional archives to the resource list.
 - "Add unlisted archives" will search the game's "Data" folder and add all missing archive names that do not belong to the game (aka. starting with "SeventySix -")
 - "Remove non-existant archives" will remove non-existing files from the list, effectively cleaning up left-overs.
+- "Remove game's archives" will remove any archive starting with "SeventySix - " from the list. This is to remove archives that should be loaded by the game either way.
 
 Any changes you make will be saved automatically. It usually takes 5 seconds to do so or immediately when closing the window.
 
