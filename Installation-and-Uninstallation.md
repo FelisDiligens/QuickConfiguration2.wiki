@@ -28,7 +28,9 @@ In the app's settings, there's a check update button:
 
 ![](images/settings-update-button.png)
 
-When it found an update, click the "Download and install now" button to update.
+When it found an update, click the "Download and install now" button to update:
+
+![](images/settings-update-available.png)
 
 ## How do I uninstall the app?
 
