@@ -304,9 +304,12 @@ Lastly, "Copy files" is just that: Copying files. If all else fails, this is the
 
 ### Choosing a resource list
 
-> [!NOTE]
-> Changing the resource list after having already installed mods will not transfer archive names between the lists.
-> You may have to edit the ini files manually beforehand.
+You can pick whether the mod manager uses `sResourceIndexFileList` or `sResourceArchive2List`:
 
-You can pick whether the mod manager uses `sResourceIndexFileList` or `sResourceArchive2List`.  
-As far as I know, it makes no difference. Defaults to `sResourceArchive2List`.
+![](images/mods-settings-resource-list-2.png)
+
+It should automatically transfer the resources from one list to another.
+If you happen to have both in your Fallout76Custom.ini, they will be merged.
+
+If you play Fallout 76 in a language other than English and the voice over changes to English,
+then you may try switchting to `sResourceIndexFileList`.
