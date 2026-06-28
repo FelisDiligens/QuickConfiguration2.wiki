@@ -9,7 +9,7 @@
 ## After installing mods, my game's voice over switched to English.
 
 In the mod manager under the "Settings" tab, switch the resource list from `sResourceArchive2List` to `sResourceIndexFileList`:  
-![](images/mods-settings-resource-list.png)
+![](images/mods-settings-resource-list-2.png)
 
 ## I cannot drag-and-drop files into the mod manager.
 
