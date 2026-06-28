@@ -22,6 +22,14 @@ To download and run the app:
 
 If you wish to "install" the app (integrate it into the menus), I recommend using [Gear Lever](https://github.com/mijorus/gearlever#readme).
 
+## How do I update the app?
+
+In the app's settings, there's a check update button:
+
+![](images/settings-update-button.png)
+
+When it found an update, click the "Download and install now" button to update.
+
 ## How do I uninstall the app?
 
 ### On Windows
