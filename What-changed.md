@@ -11,6 +11,7 @@ The following goes into detail over the changes if you're curious.
   - [Multiple \*.ba2 archives for a single mod](#multiple-ba2-archives-for-a-single-mod)
   - [Bundled archives](#bundled-archives)
   - [Drag and drop requires a window now](#drag-and-drop-requires-a-window-now)
+  - [Conflicting archives](#conflicting-archives)
 - [\*.ini files and tweaks](#ini-files-and-tweaks)
   - [Backups](#backups)
   - [Custom tweaks](#custom-tweaks)
@@ -72,6 +73,14 @@ There's a button under "Archive2" in the mod manager's tool row. See [Archive2](
 
 Dragging and dropping files into the mod manager requires you to open a separate window.
 This is explained in detail in the [Troubleshooting](Troubleshooting) article.
+
+### Conflicting archives
+
+In v1, the deployment process would abort with an error message when archives with the same name were found:
+![](images/legacy-conflicting-archives-error.png)
+
+The deployment process does no longer abort when it finds conflicting archives.
+You can manually check for conflicts by selecting "More" → "Show conflicting files" in the tool row.
 
 ## \*.ini files and tweaks
 
