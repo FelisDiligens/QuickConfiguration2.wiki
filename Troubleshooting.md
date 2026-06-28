@@ -1,9 +1,15 @@
 **Table of Contents**
 
+- [After installing mods, my game's voice over switched to English.](#after-installing-mods-my-games-voice-over-switched-to-english)
 - [I cannot drag-and-drop files into the mod manager.](#i-cannot-drag-and-drop-files-into-the-mod-manager)
   - [Run as administrator](#run-as-administrator)
 - [Couldn't load/parse \*.ini files - What to do?](#couldnt-loadparse-ini-files---what-to-do)
 - [Login with NexusMods failed](#login-with-nexusmods-failed)
+
+## After installing mods, my game's voice over switched to English.
+
+In the mod manager under the "Settings" tab, switch the resource list from `sResourceArchive2List` to `sResourceIndexFileList`:  
+![](images/mods-settings-resource-list.png)
 
 ## I cannot drag-and-drop files into the mod manager.
 
