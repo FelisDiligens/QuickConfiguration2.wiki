@@ -57,8 +57,8 @@ Then restart the app and try again. If it still doesn't work, you may have to ex
 
 ## Couldn't load/parse \*.ini files - What to do?
 
-See: [Troubleshooting: \*.ini files](Troubleshooting:-*.ini-files)
+See: [Troubleshooting: \*.ini files](https://github.com/FelisDiligens/QuickConfiguration2/wiki/Troubleshooting:-*.ini-files)
 
 ## Login with NexusMods failed
 
-See: [Troubleshooting: Login with NexusMods failed](Troubleshooting:-Login-with-NexusMods-failed)
+See: [Troubleshooting: Login with NexusMods failed](https://github.com/FelisDiligens/QuickConfiguration2/wiki/Troubleshooting:-Login-with-NexusMods-failed)
