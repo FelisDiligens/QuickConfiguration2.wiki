@@ -20,6 +20,7 @@
 - [Mod Manager Guide](Mod-Manager-Guide)
 - [NexusMods Integration](NexusMods-Integration)
 - [Game Profiles](Game-Profiles)
+- [Archive2](Archive2)
 - [What changed?](What-changed)
 
 \
