@@ -251,19 +251,24 @@ You have to do so manually. It will not automatically check for updates.
 When an update is available *(and you use the NexusMods API)*, the version of the mod in the list is shown like this:  
 <img src="images/mods-update-available.png" width="725" alt="Screenshot of a mod with current version in red and in parentheses">
 
-There is currently no "auto-update" for mods, so you need to reinstall the mod or replace it's folder contents.
-
-You could update the mod's folder content like so:
+There is no "auto-update" for mods, but the mod manager will offer the "Update existing mod" option when installing a mod, so you could update the mod like so:
 
 1. First, download the latest version of the mod from NexusMods.
-2. Extract it, if it's an archive.
-3. Open the mod's folder by first selecting the mod in the list which opens the side panel. Then in the side panel, click the button with the folder icon ("Open mod folder") to open the mod's folder:  
-   <img src="images/mods-open-mod-folder.png" alt="Screenshot of the 'Open mod folder' button">
-4. Delete all folder contents.
-5. Drag-and-drop the mod's files into the mod folder.
-6. Click on "Set latest version" *(if you're using the NexusMods API)*.  
-   <img src="images/mods-nexusmods-details.png" width="416" alt="Screenshot of the side panel with Nexusmods details">
-7. Deploy mods (even if it says that everything is up-to-date).
+2. Install the mod as usual:  
+   <img src="images/mods-install-mod-buttons.png" width="211" alt="Screenshot of 'Install mod' dropdown">
+3. In the install dialog at the top, pick "Update existing mod":  
+   <img src="images/mods-update-existing-mod-tabs.png" alt="Screenshot of the 'Open mod folder' button">
+4. When you switch to "Update existing mod", a dropdown appears:  
+   <img src="images/mods-update-existing-mod-pick-a-mod.png" alt="Screenshot of the 'Open mod folder' button">  
+   Pick the mod you want to update:  
+   <img src="images/mods-update-existing-mod-example-picked.png" alt="Screenshot of the 'Open mod folder' button">
+5. Once a mod is picked, you'll find that the "Details" and "Installation" sections are updated. If you wish, you may type in the current version of the mod:  
+   <img src="images/mods-update-existing-mod-version-field.png" alt="Screenshot of the 'Open mod folder' button">
+6. Click on install below:  
+   <img src="images/mods-install-modal-install-button.png" width="205" alt="Screenshot of the 'Install' button">  
+   The mod will be updated and remain in the same position in the mod order.
+7. Afterwards, click "Deploy mods":  
+   <img src="images/mods-deploy-necessary-button.png" width="276" alt="">
 
 ## How to change where mods are stored?
 
