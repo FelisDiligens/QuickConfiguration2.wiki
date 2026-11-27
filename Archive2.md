@@ -1,7 +1,9 @@
 Archive2 is a compression tool made by Bethesda and comes bundled with the Fallout 4 Creation Kit.
 It is used to pack \*.ba2 archives that are loaded by the game.
 
-For simplicity, it is included with this app.
+\*.ba2 files are the successor to the \*.bsa files. This format got introduced with Fallout 4 and continued to be used in Fallout 76.
+
+For simplicity, Archive2 is included with this app.
 
 If you're a Linux user, scroll down to see instructions on how to setup Wine and Mono.
 
@@ -34,6 +36,8 @@ Note that this might or might not work correctly and you may have to package fil
 ## For Linux users
 
 Since Archive2 is a Windows-only tool running on .NET, users need to install `wine` and `wine-mono`.
+
+The app uses your default Wine prefix, which usually is `~/.wine`. You can export `WINEPREFIX` if you want to change that (see [Arch Wiki](https://wiki.archlinux.org/title/Wine#WINEPREFIX)).
 
 Installing Wine is different for each distro, but it's usually done via the package manager:
 

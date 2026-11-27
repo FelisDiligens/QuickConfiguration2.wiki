@@ -10,6 +10,7 @@ The following goes into detail over the changes if you're curious.
   - [Installation options](#installation-options)
   - [Multiple \*.ba2 archives for a single mod](#multiple-ba2-archives-for-a-single-mod)
   - [Bundled archives](#bundled-archives)
+  - [Frozen archives](#frozen-archives)
   - [Drag and drop requires a window now](#drag-and-drop-requires-a-window-now)
   - [Conflicting archives](#conflicting-archives)
 - [\*.ini files and tweaks](#ini-files-and-tweaks)
@@ -50,9 +51,7 @@ These options were removed in v2. There is only a single "installation option" g
 Except that it actually adds `*.ba2` archives to the selected resource list automatically (defaults to `sResourceArchive2List`).
 
 That means, if a mod comes with "loose" files that need to be added to one or more ba2 archives, you need to create them manually.
-The mod manager guide will have a section explaining that in detail.
-
-Also, the "frozen" archives are removed as well. Just copy \*.ba2 files into the mod's folder directly.
+You can read through the [Archive2 page](Archive2) for more info.
 
 ### Multiple \*.ba2 archives for a single mod
 
@@ -69,10 +68,29 @@ Usually, mod authors already create ba2 archives for you. So the mod manager mak
 You can still use the algorithm from v1 to package your own bundles from "loose" files if you desire, but you'll have to do so manually.
 There's a button under "Archive2" in the mod manager's tool row. See [Archive2](Archive2) for more info.
 
+### Frozen archives
+
+In v1, archives were rebuilt everytime mods were deployed. For large mods such as high resolution texture replacers, this could take a long time.
+To speed up the deployment process, I introduced the concept of "Frozen archives". This would bundle the files into a BA2 archive only once.
+
+However v2 isn't extracting and packing BA2 archives anymore. It just copies them as is. Therefore this option has become obsolete, because the
+archives are already bundled as is (i.e. you could say frozen archives are already the default in v2).
+
+If you found that frozen archives sped up deployment a lot, this is likely because the frozen archives were stored in the game's installation folder.
+The mod manager could therefore hard link the file from the "FrozenData" folder to the "Data" folder which contributed to it being so fast.
+If you moved the mods folder to a different hard drive, then v2 is forced to copy the files instead.
+
+Therefore I recommend you move the mods folder into the game folder (or at least onto the same hard drive where the game lives).
+For large archives, if the mods are installed on the same hard drive as the game and the "Make hard links" option is selected in the settings tab, then it should link them pretty quickly.
+
+Due to the hard links, it will actually not occupy more disk space.
+
 ### Drag and drop requires a window now
 
 Dragging and dropping files into the mod manager requires you to open a separate window.
 This is explained in detail in the [Troubleshooting](Troubleshooting) article.
+
+Unfortunately, this is an upstream issue with Microsoft Edge WebView2, see [tauri-apps/tauri#14373](https://github.com/tauri-apps/tauri/issues/14373).
 
 ### Conflicting archives
 
@@ -80,6 +98,7 @@ In v1, the deployment process would abort with an error message when archives wi
 ![](images/legacy-conflicting-archives-error.png)
 
 The deployment process does no longer abort when it finds conflicting archives.
+Instead it will deploy the files of the *last* mod in the list (so mods below will overwrite mods above in the list).
 You can manually check for conflicts by selecting "More" → "Show conflicting files" in the tool row.
 
 ## \*.ini files and tweaks

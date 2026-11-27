@@ -21,6 +21,8 @@ There is also an extra migration chapter in this guide to help you transition to
   - [How to get the thumbnails and additional information in the side panel?](#how-to-get-the-thumbnails-and-additional-information-in-the-side-panel)
   - [How to check for updates?](#how-to-check-for-updates)
   - [How to update a mod?](#how-to-update-a-mod)
+    - [For free users](#for-free-users)
+    - [For premium users](#for-premium-users)
   - [How to change where mods are stored?](#how-to-change-where-mods-are-stored)
 - [More information](#more-information)
   - [Settings](#settings)
@@ -242,32 +244,64 @@ Example:
 
 ## How to check for updates?
 
-Same as [above](#how-to-get-the-pretty-thumbnails-in-the-side-panel), but you click on "NexusMods Integration → Check for updates".
+Same as [above](#how-to-get-the-thumbnails-and-additional-information-in-the-side-panel), but you click on "NexusMods Integration → Check for updates".
 
-You have to do so manually. It will not automatically check for updates.
+You have to do so manually. It will not automatically check for updates because that uses up your rate limit (See [What is the rate limit?](NexusMods-Integration#what-is-the-rate-limit)).
 
 ## How to update a mod?
 
-When an update is available *(and you use the NexusMods API)*, the version of the mod in the list is shown like this:  
-<img src="images/mods-update-available.png" width="725" alt="Screenshot of a mod with current version in red and in parentheses">
+When an update is available *(and you use the NexusMods API)*, the version of the mod in the list is shown underneath in red and an "Update" button appears:  
+<img src="images/mods-update-available.png" alt="Screenshot of a mod with current version in red and in parentheses">
 
-There is no "auto-update" for mods, but the mod manager will offer the "Update existing mod" option when installing a mod, so you could update the mod like so:
+When you click on the update button, it will do one of these things:
+- If your NexusMods account is "Basic" then it will open the mod link in your browser.
+- If your NexusMods account is "Premium" then it will download the latest mod file directly.
 
-1. First, download the latest version of the mod from NexusMods.
-2. Install the mod as usual:  
-   <img src="images/mods-install-mod-buttons.png" width="211" alt="Screenshot of 'Install mod' dropdown">
-3. In the install dialog at the top, pick "Update existing mod":  
-   <img src="images/mods-update-existing-mod-tabs.png" alt="Screenshot of the 'Open mod folder' button">
-4. When you switch to "Update existing mod", a dropdown appears:  
-   <img src="images/mods-update-existing-mod-pick-a-mod.png" alt="Screenshot of the 'Open mod folder' button">  
-   Pick the mod you want to update:  
-   <img src="images/mods-update-existing-mod-example-picked.png" alt="Screenshot of the 'Open mod folder' button">
-5. Once a mod is picked, you'll find that the "Details" and "Installation" sections are updated. If you wish, you may type in the current version of the mod:  
-   <img src="images/mods-update-existing-mod-version-field.png" alt="Screenshot of the 'Open mod folder' button">
-6. Click on install below:  
-   <img src="images/mods-install-modal-install-button.png" width="205" alt="Screenshot of the 'Install' button">  
-   The mod will be updated and remain in the same position in the mod order.
+This is because only premium subscribers can download files via the API directly. Free users have to download mods by clicking the "Mod manager download" button on their website.
+
+### For free users
+
+1. Click on the update button:  
+   <img src="images/mods-update-available.png" alt="Screenshot of a mod with current version in red and in parentheses">
+2. Pick the file you want to download and click the "Mod manager download" button in your web browser:  
+   <img src="images/nxm-mod-manager-download-button.png" width="456" alt="Screenshot of a 'Mod manager download' button on NexusMods">  
+   Make sure you've registered the app as a handler for nxm links. See [above](#how-to-download-mods-with-the-mod-manager-download-buttons-in-nexusmods).
+3. The mod manager will download the file to your downloads folder (usually `C:\Users\<your-name>\Downloads` or `/home/<your-name>/Downloads`).
+4. After the download, it will show the regular installation dialog. If it didn't already detect that the mod had already been installed, pick "Update existing mod" at the top:  
+   <img src="images/mods-update-existing-mod-tabs.png" alt="Screenshot of the 'Create new mod' and 'Update existing mod' button group">  
+   And pick the mod you want to update:  
+   <img src="images/mods-update-existing-mod-zfe-picked.png" alt="Screenshot of the 'Pick a mod' select dropdown">  
+   Although it should usually do that on its own.
+5. Once a mod is picked (or has been automatically selected for you), you'll find that the "Details" and "Installation" sections are updated:  
+   <img src="images/mods-update-existing-mod-version-field.png" alt="Screenshot of the top of the details group with mod name and version filled in">
+6. When you're happy with the changes, click on the "Install" button below:  
+   <img src="images/mods-install-modal-install-button.png" width="205" alt="Screenshot of the 'Install' button at the bottom of the installation dialog">  
+   The mod will be updated (replacing its files) and remain in the same position in the mod order.
 7. Afterwards, click "Deploy mods":  
+   <img src="images/mods-deploy-necessary-button.png" width="276" alt="">
+
+### For premium users
+
+
+1. Click on the update button:  
+   <img src="images/mods-update-available.png" alt="Screenshot of a mod with current version in red and in parentheses">
+2. If the file ID is not being tracked yet, it will show you a dialog where you can select a file to download:  
+   <img src="images/mods-download-a-file-dialog.png" alt="Screenshot of a dialog asking 'Which file of ZFE do you want to download?' with a table showing three files with download buttons and a cancel button at the bottom">  
+   Otherwise it will automatically select the latest update file for you.
+3. Next, you can pick a CDN server. Pick one that is closest to you:  
+   <img src="images/mods-download-pick-cdn.png" alt="Screenshot of dialog titled 'Pick a CDN server to download the mod' with multiple cities to choose from, for example Amsterdam and Prague">
+4. The mod manager will download the file to your downloads folder (usually `C:\Users\<your-name>\Downloads` or `/home/<your-name>/Downloads`).
+5. After the download, it will show the regular installation dialog. If it didn't already detect that the mod had already been installed, pick "Update existing mod" at the top:  
+   <img src="images/mods-update-existing-mod-tabs.png" alt="Screenshot of the 'Create new mod' and 'Update existing mod' button group">  
+   And pick the mod you want to update:  
+   <img src="images/mods-update-existing-mod-zfe-picked.png" alt="Screenshot of the 'Pick a mod' select dropdown">  
+   Although it should usually do that on its own.
+6. Once a mod is picked (or has been automatically selected for you), you'll find that the "Details" and "Installation" sections are updated:  
+   <img src="images/mods-update-existing-mod-version-field.png" alt="Screenshot of the top of the details group with mod name and version filled in">
+6. When you're happy with the changes, click on the "Install" button below:  
+   <img src="images/mods-install-modal-install-button.png" width="205" alt="Screenshot of the 'Install' button at the bottom of the installation dialog">  
+   The mod will be updated (replacing its files) and remain in the same position in the mod order.
+8. Afterwards, click "Deploy mods":  
    <img src="images/mods-deploy-necessary-button.png" width="276" alt="">
 
 ## How to change where mods are stored?
@@ -287,26 +321,28 @@ Then, you'll have to move the "Mods" folder from:
 into that new path:  
 `D:\My mods\Fallout 76\Mods`
 
-Restart the app afterwards.
+Be aware that moving the mods folder to a different hard drive will likely make deployment much slower.
+The mod manager will not be able to make hard links, so it will fallback to copying files. This wastes up to twice the disk space (if you enabled all mods) and take longer to do.
 
 # More information
 
 ## Settings
 
-<img src="images/mods-settings.png" width="748" alt="">
+<img src="images/mods-settings.png" alt="Screenshot of the 'Settings' tab in the mod manager">
 
 ### Changing the file copy methods
 
 You can pick how the mod manager copies the mod's files.
 
-On Windows, I recommend hard links if (and only if) the mod files are on the same hard drive / partition as the game.
-This is generally the case if you haven't changed the default mods path.
-Hard links are like copies of a file that share the same contents. You cannot tell the difference between copies and hard links just by looking a the files in the Windows Explorer,
+I recommend leaving the option on hard links which is the default.
+Hard links are like copies of a file that share the same contents. You cannot tell the difference between copies and hard links just by looking at the files in the file explorer,
 but they waste less space and are quicker to deploy.
+However this only works if (and only if) the mod files are on the same hard drive / partition as the game. This is generally the case if you haven't changed the default mods path.
 
 Symbolic links are another option to waste less space, however, I haven't tested them yet. I do not recommend using them on Windows, as you'll have to either run the app as an administrator or turn on Developer Mode in Windows. Otherwise it will fail.
 
 Lastly, "Copy files" is just that: Copying files. If all else fails, this is the old reliable option. Pick that if you have issues deploying mods.
+Although "Make hard links" will fallback to copying files if an error occurs.
 
 ### Choosing a resource list
 
